@@ -1,0 +1,36 @@
+[PLAYER]
+name=obby
+score=0
+startTime=1785219051623
+caseSolved=false
+[VISITED_ROOMS]
+0
+[QUESTIONED_SUSPECTS]
+0
+[NOTEBOOK]
+2
+Case #001 Opened: Richard Mason found murdered in Mason Mansion Office at 10:45 PM.
+Detective Observation: this was a murder done by fateen
+[EVIDENCE_STATES]
+15
+1|false|false
+2|false|false
+3|false|false
+4|false|false
+5|false|false
+6|false|false
+7|false|false
+8|false|false
+9|false|false
+10|false|false
+11|false|false
+12|false|false
+13|false|false
+14|false|false
+15|false|false
+[SUSPECT_STATES]
+4
+1|false
+2|false
+3|false
+4|false
